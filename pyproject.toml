@@ -5,11 +5,12 @@ description = "Personal Encrypted Key-Value (KV) Storage with a TUI"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "cryptography>=46.0.1",
     "textual>=6.1.0",
 ]
 
 [project.scripts]
-pekv = "pekv.app:run"
+pekv = "pekv.core:run"
 
 [build-system]
 requires = ["setuptools"]
