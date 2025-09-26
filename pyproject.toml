@@ -1,0 +1,16 @@
+[project]
+name = "pekv"
+version = "0.1.0"
+description = "Personal Encrypted Key-Value (KV) Storage with a TUI"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "textual>=6.1.0",
+]
+
+[project.scripts]
+pekv = "pekv.app:run"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
